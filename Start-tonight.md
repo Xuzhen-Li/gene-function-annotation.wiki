@@ -44,7 +44,7 @@ Do not mix the two boxes into one “tool table.”
 
 ## When ready (after class)
 
-Install DBs per INSTALL docs, then `RUN=1` framework F1 only after review.
+Install DBs per [`INSTALL_FUNCTIONAL.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/INSTALL_FUNCTIONAL.md) + tick [`DB_INSTALL_CHECKLIST.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/DB_INSTALL_CHECKLIST.md), then `RUN=1` framework F1 only after review.
 
 If `print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`), fix `local.env` — do not paste `RUN=1` yet.
 

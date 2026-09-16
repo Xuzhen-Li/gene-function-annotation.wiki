@@ -23,6 +23,7 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 ### [Evaluate / release](Evaluate-release)
 * [METHODS required checklist](Evaluate-release#methods-required-checklist-joss--ear-tone)
 * [Golden pack — what done looks like](Evaluate-release#golden-pack--what-done-looks-like)
+* [DB install checklist](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/DB_INSTALL_CHECKLIST.md)
 
 ### [Red-lines](Red-lines) · [Plant-addons](Plant-addons) · [Chinese-door](Chinese-door)
 
@@ -65,7 +66,7 @@ Keep the **four namespaces** straight (framework vs script filenames vs TOOLS ca
 
 ![Functional spine](https://raw.githubusercontent.com/Xuzhen-Li/gene-function-annotation/main/docs/figures/functional_spine.png)
 
-[F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Plant-addons](Plant-addons)
+[F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Plant-addons](Plant-addons) · [`docs/POST_STRUCTURE.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/POST_STRUCTURE.md)
 
 ## Evaluate
 
