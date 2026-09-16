@@ -22,6 +22,7 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 
 ### [Evaluate / release](Evaluate-release)
 * [METHODS required checklist](Evaluate-release#methods-required-checklist-joss--ear-tone)
+* [Golden pack — what done looks like](Evaluate-release#golden-pack--what-done-looks-like)
 
 ### [Red-lines](Red-lines) · [Plant-addons](Plant-addons) · [Chinese-door](Chinese-door)
 
