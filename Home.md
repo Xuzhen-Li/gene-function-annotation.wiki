@@ -75,6 +75,8 @@ Use the METHODS template when you package a release.
 
 [Evaluate-release](Evaluate-release)
 
+DB install ticks: [`docs/DB_INSTALL_CHECKLIST.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/DB_INSTALL_CHECKLIST.md).
+
 ### Full page index
 
 [Start-tonight](Start-tonight) · [Concepts](Concepts) · [F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Evaluate-release](Evaluate-release) · [Red-lines](Red-lines) · [Plant-addons](Plant-addons) · [Chinese-door](Chinese-door)
