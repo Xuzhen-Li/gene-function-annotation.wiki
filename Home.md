@@ -20,12 +20,16 @@ Print-first gene **function** annotation (tables / GO / domains). Structure GFF 
 | After class | [Spine-F1](Spine-F1) / [F-numbers](F-numbers) → `RUN=1` when DBs exist |
 
 ## Tonight
+## Tonight
 
-Submit **`my_fa_plan.md`** (± list DB disk paths). That is enough for tonight.
+| Box | Do |
+|-----|-----|
+| **Submit tonight** | `my_fa_plan.md` (± path / DB list) — that is the homework |
+| **Print-only until review** | ``flow.py` / `print_qc_commands.py``; if `print_qc` prints `[STOP]` and exits 1 ⇒ **no** `RUN=1` |
 
-Do **not** treat InterProScan / full F1 as tonight’s homework. Honest classroom stop: plan read + DB budget listed.
+Do **not** treat InterProScan / full F1 as tonight’s deliverable.
 
-Expand: [Start-tonight](Start-tonight) · hard list: [Red-lines](Red-lines)
+Expand: [Start-tonight](Start-tonight) · [Concepts](Concepts) · [Red-lines](Red-lines)
 
 ## Path
 
@@ -49,6 +53,7 @@ Use the METHODS template when you package a release.
 
 | Page | Use when |
 |------|----------|
+| [Concepts](Concepts) | Anti-examples (oral check) |
 | [Start-tonight](Start-tonight) | Classroom stop, no IPS tonight |
 | [Red-lines](Red-lines) | Hard do-nots (second screen) |
 | [F-numbers](F-numbers) | Four namespaces |
