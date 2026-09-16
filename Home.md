@@ -1,7 +1,24 @@
 # gene-function-annotation
 
-Print-first gene **function** annotation (tables / GO / domains). Structure GFF lives in sibling [gene-structure-annotation](https://github.com/Xuzhen-Li/gene-structure-annotation/wiki).
+Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://github.com/bpp/smbe-2025-workshop/wiki)): **TOC → classroom stop → spine → evaluate**. Structure GFF lives in sibling [gene-structure-annotation](https://github.com/Xuzhen-Li/gene-structure-annotation/wiki).
 
+### Workshop map
+
+### [Start tonight (classroom)](Start-tonight)
+* [Before you click `flow.py`](Start-tonight#before-you-click-flowpy)
+* [Done when](Start-tonight#done-when)
+* [Print-only vs `RUN=1`](Start-tonight#tonight-print-only--later-run1-snakemake--np-tone)
+
+### [Concepts (anti-examples)](Concepts)
+* [GFF ≠ function](Concepts#1-structure-gff--function-done)
+* [Domains ≠ proof of model](Concepts#2-fa-domains--go--proof-the-gene-model-is-correct)
+* [F8 ≠ census](Concepts#3-f8-screen--nlr-census)
+
+### [F-numbers](F-numbers) · [Spine-F1](Spine-F1)
+### [Evaluate / release](Evaluate-release)
+### [Red-lines](Red-lines) · [Plant-addons](Plant-addons) · [Chinese-door](Chinese-door)
+
+---
 ## Overview
 
 | | |
