@@ -14,8 +14,15 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 * [Domains ≠ proof of model](Concepts#2-fa-domains--go--proof-the-gene-model-is-correct)
 * [F8 ≠ census](Concepts#3-f8-screen--nlr-census)
 
-### [F-numbers](F-numbers) · [Spine-F1](Spine-F1)
+### [F-numbers](F-numbers)
+* [Four namespaces](F-numbers)
+
+### [Spine-F1](Spine-F1)
+* [proteins → F0 → F1 → merge](Spine-F1)
+
 ### [Evaluate / release](Evaluate-release)
+* [METHODS required checklist](Evaluate-release#methods-required-checklist-joss--ear-tone)
+
 ### [Red-lines](Red-lines) · [Plant-addons](Plant-addons) · [Chinese-door](Chinese-door)
 
 ---
@@ -65,17 +72,9 @@ Use the METHODS template when you package a release.
 
 [Evaluate-release](Evaluate-release)
 
-### Wiki pages
+### Full page index
 
-| Page | Use when |
-|------|----------|
-| [Concepts](Concepts) | Anti-examples (oral check) |
-| [Start-tonight](Start-tonight) | Classroom stop, no IPS tonight |
-| [Red-lines](Red-lines) | Hard do-nots (second screen) |
-| [F-numbers](F-numbers) | Four namespaces |
-| [Spine-F1](Spine-F1) | proteins → F0 → F1 → merge |
-| [Evaluate-release](Evaluate-release) | F-L0 / F-L1 + METHODS |
-| [Plant-addons](Plant-addons) | F4 / F6 / F8 / F9 |
-| [Chinese-door](Chinese-door) | Pointer to `docs/zh` |
+[Start-tonight](Start-tonight) · [Concepts](Concepts) · [F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Evaluate-release](Evaluate-release) · [Red-lines](Red-lines) · [Plant-addons](Plant-addons) · [Chinese-door](Chinese-door)
+
 
 Full ops docs live in the [main repo](https://github.com/Xuzhen-Li/gene-function-annotation).
