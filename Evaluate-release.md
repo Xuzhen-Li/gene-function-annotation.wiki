@@ -7,6 +7,8 @@
 | **F-L0** | Slim / provisional — fast frame, IPS deferred, or incomplete merge |
 | **F-L1** | Qualified — hard Gate-F* (default paper FA) |
 
+**Accept & stop:** METHODS checklist incomplete or `print_qc` still `[STOP]` ⇒ **no cluster / no L1 claim** (classroom plan-only exempt).
+
 **grade ≠ status** — never write `status=F-L1`.
 
 Plant add-ons are not a higher grade by themselves.
