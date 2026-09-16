@@ -37,13 +37,14 @@ A qualified function release is a **directory** `function/release/TAG/` (or your
 ```
 function/release/TAG/
   functional_master.tsv   # one row per gene_id
+  proteins.faa            # or TAG.proteins.faa — same IDs as master (required by check_release_pack.py)
   METHODS.md              # grade= · status= · frame= · versions · protein provenance
-  qc/                     # F0 BUSCO summary, merge notes (no multi-GB DBs)
+  qc/                     # F0 BUSCO summary, merge notes (optional; no multi-GB DBs)
 ```
 
 **Done when (pack):**
 
-- [ ] `python3 pipeline/check_release_pack.py path/to/release/TAG` → exit **0** when the FA pack layout is present.
+- [ ] `python3 pipeline/check_release_pack.py path/to/release/TAG` → exit **0** (master TSV + **proteins `.faa`** + METHODS-like file).
 - [ ] METHODS required checklist on this page is fully ticked (classroom plan-only exempt).
 - [ ] `grade` / `status` / `frame` agree with what you ran (framework F1 vs waiver).
 - [ ] Upstream structure `RELEASE_TAG` / protein hash is recorded (Gate-F1).
