@@ -1,21 +1,34 @@
-# Start tonight (Classroom)
+# Start tonight (function)
 
-## What to submit tonight
+Classroom / honest stop. Full hard list: [Red-lines](Red-lines).
 
-1. Generate and **read** `my_fa_plan.md` (from `flow.py` + your answers).
-2. Optionally list DB / disk paths (Swiss-Prot, eggNOG, InterPro home, protein BUSCO lineage).
-3. Know the F numbering table so you do not mix framework F2 with script `F2_eggnog.sh`.
+## Before you click `flow.py`
 
-That is the **Classroom / honest stop**.
+1. Clone [gene-function-annotation](https://github.com/Xuzhen-Li/gene-function-annotation).
+2. Have structure hand-off: `PROTEINS_FA` + `RELEASE_TAG` (or protein hash) — else go back to the structure wiki.
+3. Copy `pipeline/flow_tool/answers.example.yaml` → `my_answers.yaml`.
+4. Optional: copy `config/example.env` → `config/local.env` and list DB paths (placeholders OK if you **stop** tonight).
 
-## What is NOT tonight
+```bash
+python3 pipeline/flow_tool/flow.py --answers my_answers.yaml -o my_fa_plan.md
+```
 
-- Do **not** finish InterProScan (IPS) as the classroom deliverable.
-- Do **not** treat full framework F1 + merge as “due tonight” unless the instructor says so.
-- Do **not** start FA without a named structure protein source (`RELEASE_TAG` / hash).
+## Done when
 
-## When ready (after review)
+- [ ] You generated and **read** `my_fa_plan.md`.
+- [ ] DB paths in `local.env` are listed **or** honestly left empty for tonight.
+- [ ] You can say one line: write `grade=` and `status=` separately (never `status=F-L1`); name `frame=F1` (or waiver).
 
-[`docs/INSTALL_FUNCTIONAL.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/INSTALL_FUNCTIONAL.md) → `RUN=1` framework F1 → tick the evaluation checklist. **F-L1** is the acceptance *bar*, not “must finish IPS tonight.”
+## When ready (after class)
 
-See also: [Red-lines](Red-lines) · [Home](Home)
+Install DBs per INSTALL docs, then `RUN=1` framework F1 only after review.
+
+If `print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`), fix `local.env` — do not paste `RUN=1` yet.
+
+## Keypoints
+
+1. **`my_fa_plan.md` is tonight’s deliverable** — not InterProScan.
+2. **`F2_eggnog.sh` ≠ frame F2** — it is the eggNOG step inside framework F1.
+3. **`[STOP]` means fix env** — placeholders are not a runnable QC plan.
+
+[Home](Home) · [F-numbers](F-numbers) · [Red-lines](Red-lines)

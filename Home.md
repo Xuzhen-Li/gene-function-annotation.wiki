@@ -2,6 +2,23 @@
 
 Print-first gene **function** annotation (tables / GO / domains). Structure GFF lives in sibling [gene-structure-annotation](https://github.com/Xuzhen-Li/gene-structure-annotation/wiki).
 
+## Overview
+
+| | |
+|--|--|
+| **Objectives** | (a) Produce `my_fa_plan.md`. (b) Name framework **F1** (or a written waiver). (c) State that tonight’s stop ≠ InterProScan. |
+| **Time** | Classroom stop ≈ **30–45 min** (plan only). |
+| **Requirements** | Clone this repo; stable structure `proteins.faa` + `RELEASE_TAG` (or hash) before claiming FA progress. |
+
+## Agenda (classroom)
+
+| Min | Do |
+|-----|-----|
+| 0–10 | Read **Tonight** + skim [Red-lines](Red-lines) |
+| 10–25 | Run FA `flow.py` → open `my_fa_plan.md` |
+| 25–40 | List DB paths in `local.env` **or** honest stop |
+| After class | [Spine-F1](Spine-F1) / [F-numbers](F-numbers) → `RUN=1` when DBs exist |
+
 ## Tonight
 
 Submit **`my_fa_plan.md`** (± list DB disk paths). That is enough for tonight.
@@ -16,9 +33,9 @@ Default spine: proteins → **F0** → framework **F1** (DIAMOND + eggNOG + Inte
 
 Keep the **four namespaces** straight (framework vs script filenames vs TOOLS cards vs Gates). Plant add-ons (F4/F6/F8/F9) sit **on top of F1** — they are not a higher grade by themselves.
 
-[F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Plant-addons](Plant-addons)
-
 ![Functional spine](https://raw.githubusercontent.com/Xuzhen-Li/gene-function-annotation/main/docs/figures/functional_spine.png)
+
+[F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Plant-addons](Plant-addons)
 
 ## Evaluate
 
