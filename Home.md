@@ -18,6 +18,8 @@ Keep the **four namespaces** straight (framework vs script filenames vs TOOLS ca
 
 [F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Plant-addons](Plant-addons)
 
+![Functional spine](https://raw.githubusercontent.com/Xuzhen-Li/gene-function-annotation/main/docs/figures/functional_spine.png)
+
 ## Evaluate
 
 Release grades are **F-L0 / F-L1**. Write `grade=` and `status=provisional|qualified` separately — never `status=F-L1`.
@@ -25,10 +27,6 @@ Release grades are **F-L0 / F-L1**. Write `grade=` and `status=provisional|quali
 Use the METHODS template when you package a release.
 
 [Evaluate-release](Evaluate-release)
-
----
-
-![Functional spine](https://raw.githubusercontent.com/Xuzhen-Li/gene-function-annotation/main/docs/figures/functional_spine.png)
 
 ### Wiki pages
 

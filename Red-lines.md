@@ -36,7 +36,7 @@ Hard English do-nots. Second screen after [Home](Home) Tonight. Classroom detail
 ## F8 screen
 
 - F8 = candidates (`nlr_candidates.tsv`) after IPS (± HRP) — not “all resistance genes proven.”
-- Do not conflate structure **S7** `families.tsv` timing with FA F8 output (convert with `F8b` if looping back).
+- Do not conflate structure S7 `families.tsv` timing with FA F8 output (convert with `F8b` if looping back).
 
 ## F1 required; add-ons optional
 
