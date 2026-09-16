@@ -19,6 +19,16 @@ python3 pipeline/flow_tool/flow.py --answers my_answers.yaml -o my_fa_plan.md
 - [ ] DB paths in `local.env` are listed **or** honestly left empty for tonight.
 - [ ] You can say one line: write `grade=` and `status=` separately (never `status=F-L1`); name `frame=F1` (or waiver).
 
+
+## Tonight: print only · Later: `RUN=1` (Snakemake `-np` tone)
+
+| Box | Do |
+|-----|-----|
+| **Tonight** | `flow.py` → read plan; optional `print_qc_commands.py` — if `[STOP]` / exit 1, **stop** |
+| **Cluster later** | Fix real env, then `RUN=1 bash pipeline/…` only after review |
+
+Do not mix the two boxes into one “tool table.”
+
 ## When ready (after class)
 
 Install DBs per INSTALL docs, then `RUN=1` framework F1 only after review.
