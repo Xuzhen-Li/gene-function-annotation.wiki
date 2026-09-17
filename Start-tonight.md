@@ -52,6 +52,6 @@ If `python3 pipeline/print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`
 
 1. **`my_fa_plan.md` is tonight’s deliverable** — not InterProScan.
 2. **`F2_eggnog.sh` ≠ frame F2** — it is the eggNOG step inside framework F1.
-3. **`[STOP]` means fix env** — placeholders are not a runnable QC plan.
+3. **`[STOP]` means fix env** — placeholders are not a runnable QC plan. Browsing with `--env config/example.env` **will** show `[STOP]` — **expected**, not a broken printer.
 
 [Home](Home) · [F-numbers](F-numbers) · [Red-lines](Red-lines)
