@@ -22,7 +22,7 @@ python3 pipeline/flow_tool/flow.py --answers my_answers.yaml -o my_fa_plan.md
 |------|------|
 | Classroom | Hand in `my_fa_plan.md`. Do **not** claim L1 / F-L1 / finished BRAKER / IPS. |
 | Before any `RUN=1` | [Done when](#done-when) on this page **and** METHODS checklist / oral Concepts checks as applicable must be ticked. |
-| `print_qc` | Must exit **0** with **no** `[STOP]` (no `YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`). Otherwise **no cluster**. |
+| `python3 pipeline/print_qc_commands.py` | Must exit **0** with **no** `[STOP]` (no `YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`). Otherwise **no cluster**. |
 
 Unchecked Done when = **forbidden** to paste `RUN=1` / sbatch.
 
@@ -37,7 +37,7 @@ Unchecked Done when = **forbidden** to paste `RUN=1` / sbatch.
 
 | Box | Do |
 |-----|-----|
-| **Tonight** | `flow.py` → read plan; optional `print_qc_commands.py` — if `[STOP]` / exit 1, **stop** |
+| **Tonight** | `flow.py` → read plan; optional `python3 pipeline/print_qc_commands.py` — if `[STOP]` / exit 1, **stop** |
 | **Cluster later** | Fix real env, then `RUN=1 bash pipeline/…` only after review |
 
 Do not mix the two boxes into one “tool table.”
@@ -46,7 +46,7 @@ Do not mix the two boxes into one “tool table.”
 
 Install DBs per [`INSTALL_FUNCTIONAL.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/INSTALL_FUNCTIONAL.md) + tick [`DB_INSTALL_CHECKLIST.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/DB_INSTALL_CHECKLIST.md), then `RUN=1` framework F1 only after review.
 
-If `print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`), fix `local.env` — do not paste `RUN=1` yet.
+If `python3 pipeline/print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`), fix `local.env` — do not paste `RUN=1` yet.
 
 ## Keypoints
 

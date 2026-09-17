@@ -49,7 +49,7 @@ function/release/TAG/
 - [ ] `grade` / `status` / `frame` agree with what you ran (framework F1 vs waiver).
 - [ ] Upstream structure `RELEASE_TAG` / protein hash is recorded (Gate-F1).
 
-**Picture:** if you only have scattered DIAMOND/eggNOG raw tables and no master + METHODS, you are not done.
+**Picture:** if you only have scattered DIAMOND/eggNOG raw tables and no master + **proteins `.faa`** + METHODS, you are not done.
 
 ## Checklists
 
