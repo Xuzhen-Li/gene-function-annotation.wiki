@@ -49,8 +49,8 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 
 | Box | Do |
 |-----|-----|
-| **Submit tonight** | **`my_fa_plan.md`** only (filename locked; ± path / DB list) — that is the homework |
-| **Print-only until review** | `flow.py` / `print_qc_commands.py`; if `print_qc` prints `[STOP]` and exits 1 ⇒ **no** `RUN=1` |
+| **Submit tonight** | **`my_fa_plan.md`** only (filename locked; ± path list). That is the homework. |
+| **Print-only until review** | `flow.py` / `python3 pipeline/print_qc_commands.py`. `[STOP]` / exit 1 ⇒ **no** `RUN=1`. |
 
 Do **not** treat InterProScan / full F1 as tonight’s deliverable.
 
