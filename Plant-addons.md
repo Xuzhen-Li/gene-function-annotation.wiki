@@ -18,3 +18,5 @@ F8 timing vs structure S7: structure may build `families.tsv` for G9; FA F8 writ
 More: [docs/zh/08_植物加件_F4F6F8F9.md](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/zh/08_植物加件_F4F6F8F9.md) · [SCENARIOS_FUNCTIONAL.md](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/SCENARIOS_FUNCTIONAL.md)
 
 [Home](Home) · [Spine-F1](Spine-F1)
+
+**F6 when-to-use web:** [`docs/MERCATOR_WHEN.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/MERCATOR_WHEN.md) (does not raise F-L; not a substitute for F1).
