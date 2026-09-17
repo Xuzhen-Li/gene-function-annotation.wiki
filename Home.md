@@ -54,7 +54,7 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 
 Do **not** treat InterProScan / full F1 as tonight’s deliverable.
 
-**Accept & stop:** no [Done when](Start-tonight#done-when) / green `print_qc` ⇒ **no** `RUN=1`.
+**Accept & stop:** no [Done when](Start-tonight#done-when) / green `python3 pipeline/print_qc_commands.py` ⇒ **no** `RUN=1`.
 
 Expand: [Start-tonight](Start-tonight) · [Concepts](Concepts) · [Red-lines](Red-lines)
 
@@ -78,9 +78,4 @@ Use the METHODS template when you package a release.
 
 DB install ticks: [`docs/DB_INSTALL_CHECKLIST.md`](https://github.com/Xuzhen-Li/gene-function-annotation/blob/main/docs/DB_INSTALL_CHECKLIST.md).
 
-### Full page index
-
-[Start-tonight](Start-tonight) · [Concepts](Concepts) · [F-numbers](F-numbers) · [Spine-F1](Spine-F1) · [Evaluate-release](Evaluate-release) · [Red-lines](Red-lines) · [Plant-addons](Plant-addons) · [Chinese-door](Chinese-door)
-
-
-Full ops docs live in the [main repo](https://github.com/Xuzhen-Li/gene-function-annotation).
+Full ops docs: [main repo](https://github.com/Xuzhen-Li/gene-function-annotation). Workshop map above is the page index.
